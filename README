@@ -1,0 +1,44 @@
+  ARCHLINUX AUR CONTRIBS BY AGATHA ISABELLE
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This is the README for archlinux' AUR contributed packages by Agatha Isabelle
+Moreira.
+
+List of AUR published PKGBUILDs:
+https://aur.archlinux.org/packages?SeB=m&K=devlavender
+
+All packages are added to AUR by user @devlavender:
+https://aur.archlinux.org/account/devlavender
+
+The official page for this project is:
+Project URL: https://sr.ht/~devlavender/arch-aur-contribs/
+
+The project is also mirrored to:
+ - gitlab under the project group https://gitlab.com/arch-aur
+ - github (individual repos prefixed by `arch-aur-` at my github:
+   https://github.com/devlavender?tab=repositories
+
+ 1. REPORTING BUGS
+-------------------
+
+Bugs to all packages should be reported to:
+https://todo.sr.ht/~devlavender/arch-aur-contribs
+
+Improvement suggestions are also welcome.
+
+ 2. OBTAINING THE SOURCES
+--------------------------
+
+The source for the PKGBUILDs are available at the mirror repos or at the
+project URL.
+
+ 3. CONTRIBUTING
+-----------------
+
+Patches can be contributted through the mailing list:
+ ~devlavender/arch-aur-contribs@lists.sr.ht
+
+Archives at https://lists.sr.ht/~devlavender/arch-aur-contribs
+
+Discussion on the patches are encouraged, patches will be accepted if they make
+sense and improve the packages.
